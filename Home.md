@@ -1,1 +1,12 @@
-Welcome to the waveshine wiki!
+Welcome to the Venueshine wiki!
+
+#Venueshine proposal
+
+[Venueshine heroku] () (this link doesn't work yet)
+
++[MVP List](mvp-list+
++[Schema](schema)
++[Routes](routes)
++[Sample State](sample-state)
++[Component Hierarchy](component-hierarchy)
++[Wireframes](wireframes)
