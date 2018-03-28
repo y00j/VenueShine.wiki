@@ -2,11 +2,11 @@ Welcome to the Venueshine wiki!
 
 #Venueshine proposal
 
-[Venueshine heroku] () (this link doesn't work yet)
+[Venueshine heroku] () (this link doesn't work yet)  
 
-+[MVP List](mvp-list+
-+[Schema](schema)
-+[Routes](routes)
-+[Sample State](sample-state)
-+[Component Hierarchy](component-hierarchy)
-+[Wireframes](wireframes)
++[MVP List](mvp-list)  
++[Schema](schema)  
++[Routes](routes)  
++[Sample State](sample-state)  
++[Component Hierarchy](component-hierarchy)  
++[Wireframes](wireframes)  
