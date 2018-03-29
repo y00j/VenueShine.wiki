@@ -1,6 +1,6 @@
 ## Functional Component Hierarchy
 * Root
-* * App
+  * App
 * * * NavBar
 * * * MainPage
 * * * Footer 
@@ -16,4 +16,12 @@
 * * * * state: clicked
 * * * Catagories Button
 * * * * state: clicked, hover(display drop down)
+
+## Events
+* EventIndexContainer + Event Index
+* * state: loggedIn?, events, categories
+* * Components: 
+    
+ 
+
 
