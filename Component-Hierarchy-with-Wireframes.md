@@ -7,7 +7,7 @@
 
 ## NavBar
 * Components: 
-  * SessionButtonsContainer + SessionButtons
+  * Login Button
     * State: session
   * Search Input (if logged in)
     * State: onChange = searchTerms
@@ -18,11 +18,11 @@
       * state: clicked, hover(display drop down)
 
 ## Events
-* EventIndexContainer + Event Index
+* EventIndexContainer
   * state: loggedIn?, events, categories
   * Components: 
     * EventIndexItem
-      * State: events[:id]
+      * State: bookmarked?, events[:id]
     * EventIndexItemFooter
       * State: categories[:id], bookmarks[:id]
 
