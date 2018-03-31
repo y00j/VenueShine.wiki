@@ -15,11 +15,10 @@
     * State: `session`
   * Search Input (if logged in)
     * State: onChange = searchTerms
-  * other-inputs: 
-    * New Event Button
-      * state: clicked
-    * Categories Button
-      * state: clicked, hover(display drop down)
+  * New Event Button
+    * state: clicked
+  * Categories Button
+    * state: clicked, hover(display drop down)
 
 
 
