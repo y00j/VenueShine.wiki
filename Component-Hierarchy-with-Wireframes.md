@@ -3,12 +3,16 @@
   * App
     * NavBar
     * MainPage
+      * EventIndex
+      * EventDetail
+      * CategoryPage
+      * UserDashBoard
     * Footer 
 
 ## NavBar
 * Components: 
   * Login Button
-    * State: session
+    * State: `session`
   * Search Input (if logged in)
     * State: onChange = searchTerms
   * other-inputs: 
@@ -17,10 +21,13 @@
     * Categories Button
       * state: clicked, hover(display drop down)
 
-## Events
+
+
+## EventsIndex
 * EventIndexContainer
   * state: loggedIn?, events, categories
-  * Components: 
+  * Components:
+    * Event  
     * EventIndexItem
       * State: bookmarked?, events[:id]
     * EventIndexItemFooter
@@ -32,7 +39,16 @@
     * EventCategoryItem
       * State: categories[:id]
 
-## EventPage
+## EventDetail
+* EventDetailContainer
+  * EventDetail
+    * State: events[:id]
+  * RegistrationToolBar 
+    * state: saved?, categories
+    * RegisterButton 
+
+## 
+  
 
  
 
