@@ -17,8 +17,6 @@
 |`description`    |text     |not null                 |
 |`start_date`     |date     |not null                 |
 |`end_date`       |date     |not null                 |
-|`start_time`     |time     |not null                 |
-|`end_time`       |time     |not null                 |
 |`organizer_id`   |integer  |not null                 |
 
 # Ticket Purchases
