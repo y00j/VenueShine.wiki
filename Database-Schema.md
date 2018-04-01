@@ -39,15 +39,15 @@
 # Categories
 |column name       |data type|details                 |
 |------------------|---------|------------------------|
-|id                |integer  |not null, primary key   |
-|name              |string   |not null, unique        |
+|`id`                |integer  |not null, primary key   |
+|`name`              |string   |not null, unique        |
 
 # Event Categorization
 |column name       |data type|details                 |
 |------------------|---------|------------------------|
-|id                |integer  |not null, primary key   |
-|category_id       |integer  |not null                |
-|event_id          |integer  |not null                |
+|`id`                |integer  |not null, primary key   |
+|`category_id`       |integer  |not null                |
+|`event_id`          |integer  |not null                |
 
 # Bookmarkings
 |column name       |data type|details                 |
