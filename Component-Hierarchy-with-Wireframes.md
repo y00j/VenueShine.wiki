@@ -7,6 +7,8 @@
       * EventDetail
       * CategoryPage
       * UserDashBoard
+      * Tickets
+      * CreateEvent
     * Footer 
 
 ## NavBar
