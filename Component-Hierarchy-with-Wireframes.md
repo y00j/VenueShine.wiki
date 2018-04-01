@@ -20,8 +20,6 @@
   * Categories Button
     * state: clicked, hover(display drop down)
 
-
-
 ## EventsIndex
 * EventIndexContainer
   * state: loggedIn?, events, categories
@@ -38,15 +36,55 @@
     * EventCategoryItem
       * State: categories[:id]
 
+* SearchFormContainer
+  * Components
+    * SearchInput
+    * SearchButton
+
 ## EventDetail
 * EventDetailContainer
-  * EventDetail
-    * State: events[:id]
-  * RegistrationToolBar 
-    * state: saved?, categories
-    * RegisterButton 
+  * Components
+    * EventDetail
+      * State: events[:id]
+      * Image, Name, Date/Time/Location, listing-image, CategoryTags, Organizer
+    * RegistrationToolBar 
+      * state: saved?, categories
+      * RegisterButton 
 
-## 
+## Tickets
+* TicketFormModalContainer
+  * Components
+    * TicketList
+      * TicketTypeListItem
+
+## UserDash
+* UserEventsContainer
+  * Components
+    * UserEventsIndex
+      * State: Upcoming/AlreadyPast
+      * Tabs: UpcomingEvents, SavedEvents, PastEvents
+
+* UserProfileContainer
+  * Components
+    * EditUserProfileForm
+
+## CreateEvent
+* CreateEventContainer
+  * Components
+    * CreateEventForm
+
+## SessionForm
+* SessionFormModalContainer
+  * Components
+    * SessionForm
+    
+
+
+
+
+ 
+
+  
   
 
  
