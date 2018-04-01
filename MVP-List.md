@@ -1,4 +1,4 @@
-# New account creation, login, and guest/demo login  
+# New Account Creation and Demo Login  
 # A production README   
 # Hosting on Heroku  
 # Events  
