@@ -15,25 +15,27 @@
 |`address`        |string   |not null                 |
 |`image_url`      |string   |not null                |
 |`description`    |text     |not null                 |
+|`tickets_available|integer |not null                 | 
 |`start_date`     |date     |not null                 |
 |`end_date`       |date     |not null                 |
 |`organizer_id`   |integer  |not null                 |
 
-# Ticket Purchases
+# Tickets
 |column name    |data type|details                  |
 |---------------|---------|-------------------------|
 |`id`             |integer  |not null, primary key    |
 |`name`           |string   |not null                 |
 |`price`          |integer  |not null                 |
+|`notes`          |string  |not null                 |
 |`event_id`       |integer  |not null                 |
-|`quantity`       |integer  |not null                 |
 
 # Ticket Orders 
 |column name       |data type|details                 |
 |------------------|---------|------------------------|
-|`id`                |integer  |not null, primary key   |
-|`user_id`           |integer  |not null                |
-|`ticket_purchase_id`|integer  |not null                |
+|`id`                |integer  |not null, primary key |
+|`user_id`           |integer  |not null              | 
+|`ticket_id`        |integer  |not null                |
+|`quantity`       |integer  |not null                 |
 
 # Categories
 |column name       |data type|details                 |
