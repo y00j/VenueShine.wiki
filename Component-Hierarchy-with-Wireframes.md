@@ -32,7 +32,7 @@
     * EventIndexItemFooter
       * State: categories[:id], bookmarks[:id]
 
-![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/venueshine_wireframes/1-LandingPage1.png)
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/1-LandingPage1.png)
 
 * EventCategoryContiner 
   * state: categories
@@ -40,7 +40,7 @@
     * EventCategoryItem
       * State: categories[:id]
 
-![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/venueshine_wireframes/2-LandingPage2.png)
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/2-LandingPage2.png)
 
 * SearchFormContainer
   * Components
@@ -55,7 +55,9 @@
       * Image, Name, Date/Time/Location, listing-image, CategoryTags, Organizer
     * RegistrationToolBar 
       * state: saved?, categories
-      * RegisterButton 
+      * RegisterButton
+
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/4-EventDetail.png) 
 
 ## Tickets
 * TicketFormModalContainer
@@ -63,12 +65,16 @@
     * TicketList
       * TicketTypeListItem
 
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/5-TicketModalForm.png)
+
 ## UserDash
 * UserEventsContainer
   * Components
     * UserEventsIndex
       * State: Upcoming/AlreadyPast
       * Tabs: UpcomingEvents, SavedEvents, PastEvents
+
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/7-UserDashBoard.png)
 
 * UserProfileContainer
   * Components
@@ -79,12 +85,14 @@
   * Components
     * CreateEventForm
 
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/6-NewEventForm.png)
+
 ## SessionForm
 * SessionFormModalContainer
   * Components
     * SessionForm
     
-
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/3-SessionForm.png)
 
 
 
