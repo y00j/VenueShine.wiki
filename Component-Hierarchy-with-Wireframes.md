@@ -32,11 +32,15 @@
     * EventIndexItemFooter
       * State: categories[:id], bookmarks[:id]
 
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/venueshine_wireframes/1-LandingPage1.png)
+
 * EventCategoryContiner 
   * state: categories
   * Components: 
     * EventCategoryItem
       * State: categories[:id]
+
+![](https://github.com/yujiezhu718/VenueShine/blob/master/app/assets/images/wireframes/venueshine_wireframes/2-LandingPage2.png)
 
 * SearchFormContainer
   * Components
