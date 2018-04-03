@@ -3,7 +3,7 @@
 ## HTML ROUTES
 GET / StaticPagesController#root 
 
-## API ENDPOINTS
+## API Endpoints
 
 ### Users
 `GET /api/users`
@@ -40,7 +40,40 @@ GET / StaticPagesController#root
 
 ### Tickets
 `GET /api/tickets`
-* returns list of tickets filtered by selector
+* returns tickets filtered by selector
 
-`GET /api/tickets/:id`
-* returns ticket by id
+`POST /api/tickets`
+* creates a new ticket
+
+`PATCH /api/tickets/:id`
+* edit a ticket by id
+
+`DELETE /api/tickets/:id`
+* removes a ticket by id
+
+### Ticket Order
+`GET /api/orders`
+* returns orders filtered by selector
+
+`POST /api/orders` 
+* create a ticket order
+
+`PATCH /api/orders/:id`
+* edit a ticket order 
+
+`DELETE /api/orders/:d`
+* cancels a ticket order
+
+### Categories
+`GET /api/categories/:name`
+* returns list of categories
+
+## Frontend Routes
+* `/` - landing page with event index, categories index, and search bar
+* `/login` 
+* `/signup`
+* `/dashboard` - shows the `current_user`'s dashboard tabs for their bookmarked events, registered events, and past events
+* `/events/new` - form to create new event
+* `/events/:eventId` - displays event by :eventId
+* `/events/:eventId/edit` - form to edit an event created by `current_user`
+* `/search/=querystring` - shows search results
