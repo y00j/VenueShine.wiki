@@ -16,7 +16,7 @@
 |`address`        |string   |not null                 |
 |`image_url`      |string   |not null                 |
 |`description`    |text     |not null                 |
-|`tickets_available|integer |not null                 | 
+|`tickets_available`|integer |not null                 | 
 |`start_date`     |date     |not null                 |
 |`end_date`       |date     |not null                 |
 |`organizer_id`   |integer  |not null, indexed        |
