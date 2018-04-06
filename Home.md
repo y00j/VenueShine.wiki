@@ -2,7 +2,7 @@ Welcome to the Venueshine wiki!
 
 # Venueshine proposal
 
-[Venueshine heroku]() (this link doesn't work yet)  
+[Venueshine heroku](https://venueshine.herokuapp.com/)
 
 + [MVP List](mvp-list)  
 + [Database Schema](database-schema)  
