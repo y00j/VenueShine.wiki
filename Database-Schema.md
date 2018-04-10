@@ -27,7 +27,7 @@
 |`id`             |integer  |not null, primary key  |
 |`name`           |string   |not null               |
 |`price`          |float  |not null                 |
-|`notes`          |string  |not null                |
+|`description`          |string  |not null                |
 |`event_id`       |integer  |not null, indexed      |
 
 # Ticket Orders 
